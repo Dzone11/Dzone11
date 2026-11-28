@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Shahabas KM</h1>
 <h3 align="center">A passionate Data Science enthusiast from India</h3>
 
-- 🔭 I’m currently working as **Data Scientist @St.Johns Research Institute**
+- 🔭 I’m currently working as **Market Scientist @Lifesight**
 
-- 🌱 I’m learning **Artificial Intelligence, Machine learning**
+- 🌱 I’m learning **Bayesian MMM, Frequentist models, Artificial Intelligence, Machine learning**
 
 - 👨‍💻 All of my projects are available at <a href="https://portfolio-taupe-six-90.vercel.app/">Shahabas KM - Data Science Portfolio</a>
 
